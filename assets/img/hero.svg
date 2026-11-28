@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="100%" height="auto">
+  <rect width="500" height="400" rx="20" fill="#f8d7da"/>
+  <circle cx="250" cy="200" r="140" fill="#ffffff"/>
+  <circle cx="250" cy="200" r="120" fill="#f8f9fa" stroke="#dc3545" stroke-width="8"/>
+  <path d="M180 220 C 180 300, 320 300, 320 220 Z" fill="#dc3545"/>
+  <circle cx="210" cy="170" r="15" fill="#ffc107"/>
+  <circle cx="290" cy="170" r="15" fill="#ffc107"/>
+  <path d="M250 140 Q270 120 290 140" stroke="#198754" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <text x="250" y="360" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="22" fill="#dc3545">Pol-eat-heck Restauration</text>
+</svg>

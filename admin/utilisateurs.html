@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modération Utilisateurs — Admin Pol-eat-heck</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/composants.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <header id="navigation-principale"></header>
+
+    <div class="admin-layout flex-grow-1">
+        <aside id="navigation-administration"></aside>
+
+        <main class="admin-content">
+            <h2 class="mb-4"><i class="bi bi-people me-2 text-danger"></i> Modération des Comptes Utilisateurs</h2>
+
+            <div class="card border-0 shadow-sm mb-4">
+                <div class="card-header bg-dark text-white fw-bold">
+                    <i class="bi bi-list-stars me-1"></i> Liste des Utilisateurs
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle mb-0">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Nom d'utilisateur</th>
+                                    <th>Rôle</th>
+                                    <th>Statut</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="table-admin-utilisateurs">
+                                <!-- JS Injection -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-header bg-danger text-white fw-bold">
+                            <i class="bi bi-slash-circle me-1"></i> Modération par Sélection ou ID
+                        </div>
+                        <div class="card-body">
+                            <form id="form-admin-blocage-user">
+                                <div class="mb-3">
+                                    <label class="form-label">Sélection de l'utilisateur (ou Saisie ID)</label>
+                                    <select class="form-select mb-2" id="select-user-dynamique">
+                                        <option value="">-- Sélectionner dans la liste --</option>
+                                    </select>
+                                    <input type="number" class="form-control" id="user-id-mod" placeholder="Ou saisir l'ID numérique direct (ex: 2)">
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Action requise</label>
+                                    <select class="form-select" id="user-action-mod">
+                                        <option value="true">Bloquer l'utilisateur (Compte suspendu)</option>
+                                        <option value="false">Débloquer l'utilisateur (Compte actif)</option>
+                                    </select>
+                                </div>
+                                <button type="submit" class="btn btn-danger w-100"><i class="bi bi-shield-check me-1"></i> Appliquer le statut</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer id="pied-de-page"></footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module">
+        import { injecterComposantsNavigation } from '../js/navigation.js';
+        import { chargerAdminUtilisateurs } from '../js/admin/utilisateurs.js';
+
+        document.addEventListener('DOMContentLoaded', () => {
+            injecterComposantsNavigation();
+            chargerAdminUtilisateurs();
+        });
+    </script>
+</body>
+</html>

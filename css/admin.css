@@ -1,0 +1,49 @@
+/* css/admin.css */
+.admin-layout {
+    display: flex;
+    min-height: calc(100vh - 56px);
+}
+
+.admin-sidebar {
+    width: 260px;
+    background-color: #212529;
+    color: #fff;
+    flex-shrink: 0;
+    transition: var(--pol-transition-fast);
+}
+
+.admin-sidebar .nav-link {
+    color: rgba(255, 255, 255, 0.75);
+    padding: 0.75rem 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-weight: 500;
+}
+
+.admin-sidebar .nav-link:hover, .admin-sidebar .nav-link.active {
+    color: #fff;
+    background-color: var(--pol-primary);
+}
+
+.admin-content {
+    flex: 1;
+    padding: 2rem;
+    overflow-x: hidden;
+}
+
+.kpi-card {
+    border: none;
+    border-radius: 0.75rem;
+    box-shadow: var(--pol-card-shadow);
+    transition: var(--pol-transition-fast);
+}
+
+.kpi-card:hover {
+    box-shadow: var(--pol-card-hover-shadow);
+}
+
+.kpi-icon {
+    font-size: 2.5rem;
+    opacity: 0.8;
+}

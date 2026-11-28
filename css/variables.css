@@ -1,0 +1,20 @@
+/* css/variables.css */
+:root {
+    --pol-primary: #dc3545;
+    --pol-primary-hover: #bb2d3b;
+    --pol-primary-light: #f8d7da;
+    --pol-secondary: #6c757d;
+    --pol-success: #198754;
+    --pol-warning: #ffc107;
+    --pol-danger: #dc3545;
+    --pol-info: #0dcaf0;
+    --pol-dark: #212529;
+    --pol-light: #f8f9fa;
+    --pol-white: #ffffff;
+    --pol-body-bg: #f4f6f9;
+    --pol-border-color: #dee2e6;
+    --pol-card-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    --pol-card-hover-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    --pol-transition-fast: 0.2s ease-in-out;
+    --pol-font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
