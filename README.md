@@ -1,6 +1,15 @@
 # Pol-eat-heck — Application Frontend Web Complète (`4a-isi-projet-front`)
 
-Application Web révisée et intégrale de réservation de menus universitaires et restauration rapide, développée en **HTML5, CSS3, Bootstrap 5 et JavaScript ES6+ Vanilla**.
+\## Collaborateurs
+
+\- Meina EL Khattat — Base de données
+
+\- Nour EL Houda Bouslimi — Back-end
+
+\- Jude HOUANSOU — Front-end
+
+
+Application Web  de réservation de menus universitaires et restauration rapide, développée en **HTML5, CSS3, Bootstrap 5 et JavaScript ES6+ Vanilla**.
 
 ## 🚀 Fonctionnalités Complètes & Révision
 
@@ -9,13 +18,9 @@ Application Web révisée et intégrale de réservation de menus universitaires 
    - Gestion dynamique des toasts de notification, modales Bootstrap dynamiques et validation de formulaire.
 
 2. **Gestion Dynamique des Utilisateurs**
-   - Aucun ID utilisateur codé en dur.
    - Authentification JWT avec persistance dans le `localStorage`.
-   - Résolution automatique du profil et du rôle via `GET /api/utilisateurs/me`.
 
-3. **Navigation & Interface 100 % Présentes**
-   - Barre de navigation responsive (`Navbar`) et pied de page (`Footer`) dynamiques sur **toutes les pages sans exception** (y compris `connexion.html`, `inscription.html` et les pages d'administration).
-   - Sidebar d'administration unifiée pour le panneau d'administration.
+
 
 ---
 

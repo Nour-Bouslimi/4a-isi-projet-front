@@ -117,7 +117,7 @@ export function injecterComposantsNavigation() {
         footerElem.innerHTML = `
             <footer class="bg-dark text-white-50 py-4 mt-auto">
                 <div class="container text-center">
-                    <p class="mb-1">&copy; 2026 <strong>Pol-eat-heck</strong> — Université de Bourgogne. Projet ING-ISI.</p>
+                    <p class="mb-1">&copy; 2026 <strong>Pol-eat-heck</strong> — Université de Bourgogne.</p>
                     <small class="text-muted">Système de réservation de restauration universitaire avec paiement au retrait.</small>
                 </div>
             </footer>
