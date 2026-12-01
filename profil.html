@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr" data-bs-theme="light">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,6 +10,7 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/composants.css">
 </head>
+
 <body class="d-flex flex-column min-vh-100">
 
     <header id="navigation-principale"></header>
@@ -22,10 +24,10 @@
                     </div>
                     <div class="card-body">
                         <div class="row g-3">
-                            <!-- <div class="col-md-6">
-                                <label class="form-label text-muted">ID Utilisateur</label>
-                                <input type="text" class="form-control" id="profil-id" readonly>
-                            </div> -->
+                            <div class="col-md-6">
+                                <label class="form-label text-muted">Utilisateur</label>
+                                <input type="text" class="form-control" id="profil-id">
+                            </div>
                             <div class="col-md-6">
                                 <label class="form-label text-muted">Nom d'utilisateur</label>
                                 <input type="text" class="form-control" id="profil-username" readonly>
@@ -60,7 +62,8 @@
                                 <label for="pwd-confirm" class="form-label">Confirmer le nouveau mot de passe</label>
                                 <input type="password" class="form-control" id="pwd-confirm" required minlength="4">
                             </div>
-                            <button type="submit" class="btn btn-danger"><i class="bi bi-save me-1"></i> Mettre à jour</button>
+                            <button type="submit" class="btn btn-danger"><i class="bi bi-save me-1"></i> Mettre à
+                                jour</button>
                         </form>
                     </div>
                 </div>
@@ -81,4 +84,5 @@
         });
     </script>
 </body>
+
 </html>

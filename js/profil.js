@@ -8,7 +8,7 @@ export async function chargerPageProfil() {
 
     const user = await obtenirProfil();
     if (user) {
-        document.getElementById('profil-id').value = user.id ? `#${user.id}` : 'Session Active';
+        document.getElementById('profil-id').value = "Session Active" ? "Session Active" : 'Session Active';
         document.getElementById('profil-username').value = user.nom_utilisateur || '';
         document.getElementById('profil-role').value = user.est_admin ? 'Administrateur' : 'Utilisateur Client';
         document.getElementById('profil-statut').value = user.bloque ? 'Bloqué' : 'Actif';
@@ -38,7 +38,7 @@ export async function chargerPageProfil() {
                 afficherToast("Mot de passe mis à jour avec succès !", "success");
                 formPwd.reset();
             } catch (err) {
-                afficherToast(`Erreur: ${err.message}`, "danger");
+                afficherToast(`Erreur: ${err.message} `, "danger");
             }
         });
     }
